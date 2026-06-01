@@ -1,7 +1,7 @@
 # standard_robot_pp_ros2
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Build and Test](https://github.com/SMBU-PolarBear-Robotics-Team/standard_robot_pp_ros2/actions/workflows/ci.yml/badge.svg)](https://github.com/SMBU-PolarBear-Robotics-Team/standard_robot_pp_ros2/actions/workflows/ci.yml)
+[![Build and Test](https://github.com/jiedong01/standard_robot_pp_ros2/actions/workflows/ci.yml/badge.svg)](https://github.com/jiedong01/standard_robot_pp_ros2/actions/workflows/ci.yml)
 
 ![PolarBear Logo](https://raw.githubusercontent.com/SMBU-PolarBear-Robotics-Team/.github/main/.docs/image/polarbear_logo_text.png)
 
@@ -33,7 +33,7 @@ cd ~/ros_ws
 ```
 
 ```bash
-git clone https://github.com/SMBU-PolarBear-Robotics-Team/standard_robot_pp_ros2.git src/standard_robot_pp_ros2
+git clone https://github.com/jiedong01/standard_robot_pp_ros2.git src/standard_robot_pp_ros2
 ```
 
 ```bash
